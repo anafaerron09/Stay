@@ -10,20 +10,124 @@
 </head>
 <body>
 
-    <header> <!--Cabecera de la página, contiene logo, nombre de la empresa, título principal, menú-->
-        <img src="#" alt="Logo STAY" width="100" height="100">
+    <header class="main-header"> <!--Cabecera de la página, contiene logo, nombre de la empresa, título principal, menú-->
+        <div class="header-logo">
+            <a href="../Index.html">
+                <img src="../Multimedia/Img/Logo Stay.png" alt="Logo Stay" width="100" height="100">
+            </a>
+        </div>
 
         <nav class="header-nav">
             <ul class="nav-list">
-                <li class="nav-item"><a href="Index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="../Index.html" class="nav-link">Inicio</a></li>
                 <li class="nav-item"><a href="#" class="nav-link active">Catalogo</a></li>
                 <li class="nav-item"><a href="Preguntas.html" class="nav-link">Preguntas Frecuentes</a></li>
                 <li class="nav-item"><a href="Quienes_somos.html" class="nav-link">Sobre Nosotros</a></li>
                 <li class="nav-item"><a href="Contacto.html" class="nav-link">Contacto</a></li>
             </ul>
         </nav>
-
     </header>
+
+    <main class="main-content">
+        <section class="catalog-header">
+            <div class="catalog">
+                <h1>Catálogo de Productos</h1>
+                <label for="search">Buscar:</label>
+                <input type="text" id="search" placeholder="Buscar productos..." maxlength="100">
+            </div>
+        </section>
+
+        <section class="filter-section">
+            <h2>Filtrar por:</h2>
+            <div class="filter-options">
+                <label for="price-range"><strong>Precio:</strong></label>
+                <input type="number" class="filtro-precio" data-tipo="min" value="1">
+                <input type="number" class="filtro-precio" data-tipo="max" value="1000">
+            </div>
+            <div class="filter-options">
+                <p class="category"><strong>Tipos:</strong></p>
+                
+                <input class="filter-checkbox" type="checkbox" id="todas" value="todas">
+                <label for="todas">Todas</label>
+                <input class="filter-checkbox" type="checkbox" id="audifonos" value="audifonos">
+                <label for="audifonos">Audifonos</label>
+                <input class="filter-checkbox" type="checkbox" id="accesorios" value="accesorios">
+                <label for="accesorios">Accesorios</label>
+                <input class="filter-checkbox" type="checkbox" id="Lamparas" value="lamparas">
+                <label for="Lamparas">Lámparas</label>
+                <input class="filter-checkbox" type="checkbox" id="parlantes" value="parlantes">
+                <label for="parlantes">Parlantes</label>
+                <input class="filter-checkbox" type="checkbox" id="relojes" value="relojes">
+                <label for="relojes">Relojes</label>
+            </div>
+
+            <div class="filter-options">
+                <p class="category"><strong>Marcas:</strong></p>
+                
+                <input class="filter-checkbox" type="checkbox" id="todas-marca" value="todas">
+                <label for="todas-marca">Todas</label>
+                <input class="filter-checkbox" type="checkbox" id="apple" value="apple">
+                <label for="apple">APPLE</label>
+                <input class="filter-checkbox" type="checkbox" id="jbl" value="jbl">
+                <label for="jbl">JBL</label>
+                <input class="filter-checkbox" type="checkbox" id="sing-e" value="sing-e">
+                <label for="sing-e">SING-E</label>
+            </div>
+        </section>
+
+        <section class="product-catalog">
+            <h2>Productos</h2>
+            <div class="socials-item">
+                <a href="Detalle_producto.html" target="_blank">
+                    <img src="../Multimedia/Img/Camara Cloud Storage.jpeg" alt="Camara Cloud Storage" width="200" height="200">
+                    <h2>Camara Cloud Storage</h2>
+                </a>
+                <p>Precio: ₡14,500</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Audifonos Karler ANC.jpeg" alt="Audifonos Karler ANC" width="200" height="200">
+                <h2>Audifonos Karler ANC</h2>
+                <p>Precio: ₡18,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Cargador MagSafe.jpeg" alt="Cargador MagSafe" width="200" height="200">
+                <h2>Cargador MagSafe</h2>
+                <p>Precio: ₡5,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Cable USB A Lightning.jpeg" alt="Cable USB A Lightning" width="250" height="300">
+                <h2>Cable USB A Lightning</h2>
+                <p>Precio: ₡3,500</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Cable USB A USB C.jpeg" alt="Cable USB A USB C" width="200" height="200">
+                <h2>Cable USB A USB C</h2>
+                <p>Precio: ₡2,500</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Dolphin Night Light.jpeg" alt="Dolphin Night Light" width="200" height="200">
+                <h2>Dolphin Night Light</h2>
+                <p>Precio: ₡7,500</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Parlante ColorFul Bass.jpeg" alt="Parlante ColorFul Bass" width="250" height="200">
+                <h2>Parlante ColorFul Bass</h2>
+                <p>Precio: ₡18,000</p>
+            </div>
+            
+            <div class="product-item">
+                <img src="../Multimedia/Img/Smart Watch TM8 Ultra.jpeg" alt="Smart Watch TM8 Ultra" width="250" height="200">
+                <h2>Smart Watch TM8 Ultra</h2>
+                <p>Precio: ₡25,000</p>
+            </div>
+        </section>
+    </main>
     
 </body>
 </html>
