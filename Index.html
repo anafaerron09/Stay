@@ -10,14 +10,18 @@
 </head>
 <body>
 
-    <header> <!--Cabecera de la página, contiene logo, nombre de la empresa, título principal, menú-->
-        <img src="#" alt="Logo STAY" width="100" height="100">
+    <header class="main-header"> <!--Cabecera de la página, contiene logo, nombre de la empresa, título principal, menú-->
+        <div class="header-logo">
+            <a href="#">
+                <img src="Multimedia/Img/Logo Stay.png" alt="Logo Stay" width="100" height="100">
+            </a>
+        </div>
 
         <nav class="header-nav">
             <ul class="nav-list">
                 <li class="nav-item"><a href="#" class="nav-link active">Inicio</a></li>
                 <li class="nav-item"><a href="Paginas/Catalogo_productos.html" class="nav-link">Catalogo</a></li>
-                <li class="nav-item"><a href="Preguntas.html" class="nav-link">Preguntas Frecuentes</a></li>
+                <li class="nav-item"><a href="Paginas/Preguntas.html" class="nav-link">Preguntas Frecuentes</a></li>
                 <li class="nav-item"><a href="Paginas/Quienes_somos.html" class="nav-link">Sobre Nosotros</a></li>
                 <li class="nav-item"><a href="Paginas/Contacto.html" class="nav-link">Contacto</a></li>
             </ul>
@@ -25,6 +29,48 @@
 
     </header>
     
+    <main class="main-content">
+        <section class="main-section">
+            <h2>Productos Principales</h2>
+            
+            <div class="product-item">
+                <img src="Multimedia/Img/Smart Watch TM8 Ultra.jpeg" alt="Smart Watch TM8 Ultra" width="200" height="150">
+                <h2>Smart Watch TM8 Ultra</h2>
+            </div>
+
+            <div class="product-item">
+                <img src="Multimedia/Img/Parlante Kaiboll.jpeg" alt="Parlante Kaiboll" width="250" height="200">
+                <h2>Parlante Kaiboll</h2>
+            </div>
+
+            <div class="product-item">
+                <img src="Multimedia/Img/Cargador MagSafe.jpeg" alt="Cargador MagSafe" width="200" height="200">
+                <h2>Cargador MagSafe</h2>
+            </div>
+        </section>
+
+        <section class="main-section">
+            <h2>Productos Destacados</h2>
+            <div class="product-item">
+                <img src="Multimedia/Img/Camara Cloud Storage.jpeg" alt="Camara Cloud Storage" width="250" height="300">
+                <h2>Camara Cloud Storage</h2>
+                <p>Precio: ₡14,500</p>
+            </div>
+
+            <div class="product-item">
+                <img src="Multimedia/Img/Cable USB A USB C.jpeg" alt="Cable USB A USB C" width="200" height="200">
+                <h2>Cable USB A USB C</h2>
+                <p>Precio: ₡2,500</p>
+            </div>
+
+            <div class="product-item">
+                <img src="Multimedia/Img/Dolphin Night Light.jpeg" alt="Dolphin Night Light" width="200" height="200">
+                <h2>Dolphin Night Light</h2>
+                <p>Precio: ₡7,500</p>
+            </div>
+        </section>
+    </main>
+
     <footer class="main-footer">
         <p class="footer-text">&copy; 2026 STAY. Todos los derechos reservados.  &vert; Terminos y condiciones  &vert; Política de Privacidad</p>
     </footer>
