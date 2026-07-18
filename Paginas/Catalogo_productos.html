@@ -3,27 +3,157 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Ana María Faerron, Michael Maroto, Julian Rodríguez ">
-    <meta name="description" content="Explora nuestro catálogo de productos tecnológicos con computadoras, monitores, teclados, mouse, audífonos y mucho más.">
-    <meta name="keywords" content="catálogo, tecnología, computadoras, accesorios, periféricos, electrónica">
-    <title>Catálogo productos | STAY </title>
+    <title>Catalogo de Productos</title>
 </head>
 <body>
-
-    <header> <!--Cabecera de la página, contiene logo, nombre de la empresa, título principal, menú-->
-        <img src="#" alt="Logo STAY" width="100" height="100">
-
+    <header class="main-header">
+        <div class="header-logo">
+            <a href="../Index.html">
+                <img src="../Multimedia/Img/STAY.png" alt="Logo STAY" width="100" height="100">
+            </a>
+        </div>
+        
         <nav class="header-nav">
             <ul class="nav-list">
-                <li class="nav-item"><a href="Index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="../Index.html" class="nav-link">Inicio</a></li>
                 <li class="nav-item"><a href="#" class="nav-link active">Catalogo</a></li>
-                <li class="nav-item"><a href="Preguntas.html" class="nav-link">Preguntas Frecuentes</a></li>
                 <li class="nav-item"><a href="Quienes_somos.html" class="nav-link">Sobre Nosotros</a></li>
                 <li class="nav-item"><a href="Contacto.html" class="nav-link">Contacto</a></li>
             </ul>
         </nav>
-
     </header>
-    
+    <main class="main-content">
+
+        <section class="catalog-header">
+            <div class="catalog">
+                <h1>Catálogo de Productos</h1>
+                <label for="search">Buscar:</label>
+                <input type="text" id="search" placeholder="Buscar productos..." maxlength="100">
+            </div>
+        </section>
+
+        <section class="filter-section">
+            <h2>Filtrar por:</h2>
+            <div class="filter-options">
+                <label for="price-range"><strong>Precio:</strong></label>
+                <input type="number" class="filtro-precio" data-tipo="min" value="1">
+                <input type="number" class="filtro-precio" data-tipo="max" value="1000">
+            </div>
+            <div class="filter-options">
+                <p class="category"><strong>Tipos:</strong></p>
+                
+                <input class="filter-checkbox" type="checkbox" id="todas" value="todas">
+                <label for="todas">Todas</label>
+                <input class="filter-checkbox" type="checkbox" id="altavoces" value="altavoces">
+                <label for="altavoces">Altavoces</label>
+                <input class="filter-checkbox" type="checkbox" id="audifonos" value="audifonos">
+                <label for="audifonos">Audífonos</label>
+                <input class="filter-checkbox" type="checkbox" id="smartwatches" value="smartwatches">
+                <label for="smartwatches">Smartwatches</label>
+                <input class="filter-checkbox" type="checkbox" id="lamparas" value="lamparas">
+                <label for="lamparas">Lámparas</label>
+            </div>
+
+            <div class="filter-options">
+                <p class="category"><strong>Marcas:</strong></p>
+                
+                <input class="filter-checkbox" type="checkbox" id="todas-marca" value="todas">
+                <label for="todas-marca">Todas</label>
+                <input class="filter-checkbox" type="checkbox" id="jbl" value="jbl">
+                <label for="jbl">JBL</label>
+                <input class="filter-checkbox" type="checkbox" id="sonose" value="sonose">
+                <label for="sonose">Sonose</label>
+                <input class="filter-checkbox" type="checkbox" id="kaibol" value="kaibol">
+                <label for="kaibol">Kaibol</label>
+                <input class="filter-checkbox" type="checkbox" id="akmas" value="akmas">
+                <label for="akmas">Akmas</label>
+                <input class="filter-checkbox" type="checkbox" id="unic" value="unic">
+                <label for="unic">Unic</label>
+            </div>
+        </section>  
+        
+        <section class="product-catalog">
+
+            <div class="socials-item">
+                <a href="Detalle_Producto.html" target="_blank">
+                    <img src="../Multimedia/Img/Earpods.jpeg" alt="Earpods STAY" width="200" height="200">
+                    <h2>Earpods 3rd gen</h2>
+                </a>
+                <p>Precio: ₡95,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/JBL_Blanco.jpeg" alt="JBL Blanco" width="200" height="200">
+                <h2>JBL Blanco</h2>
+                <p>Precio: ₡30,000</p>
+            </div>
+
+            <div class="product-item">
+
+                <img src="../Multimedia/Img/4kSpeaker.jpeg" alt="Altavoz 4K" width="200" height="200">
+                    <h2>Altavoz 4K</h2>
+                <p>Precio: ₡25,000</p>
+            </div>
+            
+            <div class="product-item">
+                <img src="../Multimedia/Img/Smartwatch_Negro.jpeg" alt="Smartwatch Negro" width="200" height="200">
+                <h2>Smartwatch Negro</h2>
+                <p>Precio: ₡15,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Altavoz_Sonose.jpeg" alt="Altavoz Sonose" width="200" height="200">
+                <h2>Altavoz Sonose</h2>
+                <p>Precio: ₡20,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Smartwatch_Akmas.jpeg" alt="Smartwatch Akmas" width="200" height="200">
+                <h2>Smartwatch Akmas</h2>
+                <p>Precio: ₡22,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Lampara_Unic.jpeg" alt="Lampara Unic" width="200" height="200">
+                <h2>Lámpara Unicornio</h2>
+                <p>Precio: ₡15,000</p>
+            </div>
+
+            <div class="product-item">
+                <img src="../Multimedia/Img/Smartwatch_Ultra.jpeg" alt="Smartwatch Ultra" width="200" height="200">
+                <h2>Smartwatch Ultra</h2>
+                <p>Precio: ₡30,000</p>
+            </div>
+
+        </section>
+
+        <div class="pagination-container">
+            <nav id="paginacion" class="paginacion" aria-label="Paginación de productos">
+                <ul class="paginacion-lista">
+                    <li>
+                        <button type="button" id="btn-pagina-anterior" aria-label="Página anterior">&lt;</button>
+                    </li>
+            
+                    <li>
+                        <button type="button" class="btn-pagina pagina-activa" data-page="1">1</button>
+                    </li>
+            
+                    <li>
+                        <button type="button" class="btn-pagina" data-page="2">2</button>
+                    </li>
+            
+                    <li>
+                        <button type="button" class="btn-pagina" data-page="3">3</button>
+                    </li>
+            
+                    <li>
+                        <button type="button" id="btn-pagina-siguiente" aria-label="Página siguiente">&gt;</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+    </main>
 </body>
+
 </html>

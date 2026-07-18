@@ -3,26 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Ana María Faerron, Michael Maroto, Julian Rodríguez ">
-    <meta name="description" content="Consulta las características, especificaciones y detalles de nuestros productos tecnológicos.">
-    <meta name="keywords" content="detalle de producto, especificaciones, tecnología, computadoras, accesorios">
-    <title>Detalle producto | STAY </title>
+    <title>Detalle de producto</title>
 </head>
-
 <body>
-    <header> <!--Cabecera de la página, contiene logo, nombre de la empresa, título principal, menú-->
-        <img src="#" alt="Logo STAY" width="100" height="100">
-
-        <nav class="header-nav">
+    <header class="main-header">
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="../Multimedia/img/STAY.png" alt="Logo Celestial & Woods">
+            </a>
+        </div>
+    <nav class="header-nav">
             <ul class="nav-list">
                 <li class="nav-item"><a href="../Index.html" class="nav-link">Inicio</a></li>
-                <li class="nav-item"><a href="Catalogo_productos.html" class="nav-link">Catalogo</a></li>
-                <li class="nav-item"><a href="Preguntas.html" class="nav-link">Preguntas Frecuentes</a></li>
+                <li class="nav-item"><a href="Catalogo_Productos.html" class="nav-link">Catalogo</a></li>
                 <li class="nav-item"><a href="Quienes_somos.html" class="nav-link">Sobre Nosotros</a></li>
                 <li class="nav-item"><a href="Contacto.html" class="nav-link">Contacto</a></li>
             </ul>
         </nav>
     </header>
-    
+    <main class="main-content">
+                <nav class="breadcrumb">
+            <a href="../Index.html" class="breadcrumb-link">Inicio</a>
+            <span class="breadcrumb-separator">&gt;</span>
+            <a href="Catalogo_Productos.html" class="breadcrumb-link">Catalogo</a>
+            <span class="breadcrumb-separator">&gt;</span>
+            <span class="breadcrumb-current">AirPods 3rd gen</span>
+        </nav>
+
+        <section class="search-section">
+            <form class="search-form" action="Catalogo_Productos.html" method="get">
+                <label for="search">Buscar:</label>
+                <input type="text" id="search" name="search" placeholder="Buscar productos..." maxlength="100">
+                <button type="submit" class="search-button">Buscar</button>
+            </form>
+        </section>
+
+        <section class="product-detail">
+            <div class="product-gallery">
+                <img src="../Multimedia/Img/Earpods.jpeg" alt="Miniatura 1 del producto" width="100" height="100" class="gallery-thumbnail">
+                <img src="../Multimedia/Img/Earpods3.jpeg" alt="Miniatura 2 del producto" width="100" height="100" class="gallery-thumbnail">
+            </div>
+            <div class="product-main-image">
+                <img src="../Multimedia/Img/Earpods2.jpeg" alt="Imagen principal del producto" width="300" height="400">
+            </div>
+            <div class="product-info">
+                <h1 class="product-name">AirPods 3rd gen</h1>
+                <p class="product-price">₡95.000 I.V.A.I</p>
+                <p class="product-description">Perfil de uso:
+                    Pensados para personas dinámicas, modernas y conectadas, son ideales para el uso diario en llamadas, música y ejercicio gracias a su comodidad y resistencia al sudor. Es uno de los audífonos inalámbricos más vendidos del mundo, aunque genera opiniones divididas: para muchos es el modelo "todo terreno" perfecto por su diseño abierto y ergonómico, mientras que otros prefieren la versión Pro debido a la falta de cancelación activa de ruido.                
+                </p>
+                <div class="whatsapp-contact">
+                    <img src="../Multimedia/Img/Whatsapp Icon.png" alt="Logo de WhatsApp" width="30" height="30">
+                    <p>Para mas información: <br> +506 6039 1808</p>
+                </div>
+            </div>
+        </section>
+            <section class="product-description">
+                <p>
+                    La excelente fidelidad de audio de los AirPods de 3.ª generación está potentemente anclada por la tecnología de audio espacial con seguimiento dinámico de la cabeza y una ecualización adaptativa superior. Los audífonos se presentan como radicalmente funcionales, cómodos y tecnológicos a la vez, con una arquitectura interna donde predominan transductores a medida y transistores de alta eficiencia cuidadosamente seleccionados para el ecosistema Apple.            
+                </p>
+            </section>
+    </main>
+        <footer class="main-footer">
+        <p class="footer-text">&copy; 2026 STAY. Todos los derechos reservados. &vert; Términos y condiciones &vert; Políticas de privacidad</p>
+    </footer>
 </body>
 </html>
